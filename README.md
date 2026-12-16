@@ -1,6 +1,6 @@
 # Hi, I'm Marwa 👋
 
-Backend Engineer with 3 years of professional experience building production systems in PHP and Laravel: multi-tenant SaaS, REST APIs, queues, real-time features and the pipelines that ship them. A QA background shapes how I work, so I design for edge cases and clear API contracts, and I care just as much about how code reaches production.
+Backend Engineer with 3 years of professional experience building production systems in PHP and Laravel: multi-tenant SaaS, REST APIs, queues and real-time features. I also run what I build: Linux servers with Nginx, PHP-FPM, Supervisor and systemd, GitHub Actions pipelines that deploy over SSH with health checks and automatic rollback, encrypted backups, and Docker sandboxes, plus Terraform and Kubernetes on AWS EKS from the DEPI DevOps track. A QA background shapes all of it: I design for edge cases, clear API contracts and safe releases.
 
 🌐 [Portfolio](https://marwa.elawady.site) · 💼 [LinkedIn](https://www.linkedin.com/in/marwa-abdullah-cs/) · 📫 marwa@elawady.site
 
@@ -17,6 +17,6 @@ Backend Engineer with 3 years of professional experience building production sys
 
 ## 💬 Ask me about
 
-Laravel, REST APIs, multi-tenant architecture, real-time features, payment integrations, CI/CD and self-hosted deployments.
+Laravel, REST APIs, multi-tenant architecture, real-time features, payment integrations, CI/CD pipelines, zero-touch deploys with rollback, and running apps on your own Linux server.
 
 🎯 Open to full-time backend roles.
