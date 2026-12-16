@@ -1,54 +1,22 @@
-# Hi, I'm Marwa Abdullah 👋
+# Hi, I'm Marwa Abdullah Elawady 👋
 
-Laravel backend developer with 2+ years of professional experience specialising in PHP, multi-tenant architecture, and RESTful APIs. I build production-grade systems end to end, from database design to deployment, with hands-on experience in DevOps tools like Docker, Nginx, GitHub Actions, and DigitalOcean. QA experience shaped how I think about edge cases and system reliability. My goal is to grow into a Senior Software Engineer who contributes to architecture, not just implementation.
+Backend Engineer with 3 years of professional experience building production systems in PHP and Laravel: multi-tenant SaaS, REST APIs, queues, real-time features and the pipelines that ship them. A QA background shapes how I work, so I design for edge cases and clear API contracts, and I care just as much about how code reaches production.
 
----
-## 🛠️ My Tech Stack
+🌐 [Portfolio](https://marwa.elawady.site) · 💼 [LinkedIn](https://www.linkedin.com/in/marwa-abdullah-cs/) · 📫 marwa@elawady.site
 
-<p>
-  <!-- Backend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="40" height="40"/>
-  <img src="https://laravel.com/img/logomark.min.svg" alt="Laravel" width="40" height="40"/>
-  <img src="https://laravel-livewire.com/img/logo.svg" alt="Livewire" width="40" height="40"/>
+## 🚀 Featured
 
-  <!-- Databases -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" width="40" height="40"/>
+- **[Ticketat](https://github.com/workytip/Ticketat)**: open-source event ticketing platform with a real-time seat map (Laravel 13, Reverb), multi-tenant organizations, signed QR badges and a Go check-in service that keeps the doors working when the API is down. Redis Streams / RabbitMQ with an outbox, 9 ADRs, CI for 3 services. [Live](https://ticketat.elawady.site)
+- **[Laravel Egypt Payments](https://github.com/workytip/laravel-egypt-payments)**: Laravel package for Paymob and Kashier behind one interface: hosted checkout, verified webhooks, refunds, and a fake gateway for tests. Pest tests built from the official docs.
+- **Bareeq**: live multi-tenant SaaS for jewelry retailers (POS, inventory, multi-branch treasury). Backend, servers, S3 backups and CI/CD. *(private)*
+- **[EKS CI/CD Pipeline](https://github.com/workytip/eks-terraform-infra)**: AWS EKS with Terraform, Jenkins, Docker and Kubernetes ([manifests](https://github.com/workytip/k8s-applications)). DEPI DevOps graduation project.
 
-  <!-- DevOps & Infrastructure -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="Nginx" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/digitalocean/digitalocean-original.svg" alt="DigitalOcean" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" alt="Ansible" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
+## 🛠️ Tech
 
-  <!-- Frontend -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="40" height="40"/>
+[![Skills](https://skillicons.dev/icons?i=php,laravel,go,mysql,postgres,redis,rabbitmq,docker,nginx,linux,githubactions,terraform,kubernetes,aws,react,postman&perline=8)](https://marwa.elawady.site/#skills)
 
-  <!-- Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman" width="40" height="40"/>
-</p>
+## 💬 Ask me about
 
+Laravel, REST APIs, multi-tenant architecture, real-time features, payment integrations, CI/CD and self-hosted deployments.
 
----
-- 🌐 [Portfolio](https://marwa.elawady.site/)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/marwa-abdullah-cs/)
-- ⚡ Projects: Jewelry Store Management SaaS (live in production), K8s CI/CD Blueprint (EKS + Terraform + Jenkins), Multi-Tenant Healthcare SaaS, HR Assessment System, Jumia Clone, Content Scheduler, Hafezon
-- 🔭 Currently working on: NFC/IoT integration for inventory stocktaking, scaling a live multi-tenant SaaS
-- 💬 Ask me about: Laravel, REST APIs, Database Design, Multi-tenant Architecture, CI/CD, DigitalOcean deployments
-
-
----
-
-
+🎯 Open to full-time backend roles.
