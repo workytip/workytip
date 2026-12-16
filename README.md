@@ -1,4 +1,4 @@
-# Hi, I'm Marwa Abdullah Elawady 👋
+# Hi, I'm Marwa 👋
 
 Backend Engineer with 3 years of professional experience building production systems in PHP and Laravel: multi-tenant SaaS, REST APIs, queues, real-time features and the pipelines that ship them. A QA background shapes how I work, so I design for edge cases and clear API contracts, and I care just as much about how code reaches production.
 
